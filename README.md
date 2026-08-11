@@ -1,16 +1,14 @@
-## Hi there 👋
+# Business Analyst in Training
+## Professional Profile
+I'm currently studying Business Analysis and transitioning into the BA field.
 
-<!--
-**Daria-ned/Daria-ned** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I have professional experience as a Management & Sales Assistant, with a focus on communication, coordination, research, and CRM management.
+### Skills
+- Requirements gathering & analysis;
+- User stories & acceptance criteria;
+- Use cases;
+- Stakeholder communication;
+- CRM & task management tools.
+#### Currently Learning
+- Git & GitHub;
+- SQL.
